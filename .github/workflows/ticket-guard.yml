@@ -24,7 +24,7 @@ jobs:
       issues: read
       pull-requests: read
     steps:
-      - uses: illia-m-b/ticket-guard-action@aa0d4f36b605619690f996f731b1d22ab8be8d57 # v1.0.0
+      - uses: illia-m-b/ticket-guard-action@f7af58624f02f408b0357b4e25016ac3db7fc07f # v1.0.1
         with:
           extract-from: pr-body
           forbidden-labels: |
